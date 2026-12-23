@@ -1,2 +1,47 @@
-# PRODIGY_ML_01
-Task 1 Linear Regression notebook and dataset
+PRODIGY_ML_01 – House Price Prediction
+
+Machine Learning Internship – Task 1
+
+This project is part of my Machine Learning Internship at Prodigy InfoTech.
+
+Objective
+
+Build a Linear Regression model to predict house prices based on key property features:
+• Square Footage: GrLivArea
+• Number of Bedrooms: BedroomAbvGr
+• Number of Bathrooms: FullBath
+
+Dataset
+
+• File: train.csv
+• Source: House Prices – Advanced Regression Techniques (Kaggle)
+• Target Variable: SalePrice
+
+Technologies Used
+
+• Python
+• Jupyter Notebook
+• Pandas & NumPy
+• Matplotlib & Seaborn
+• Scikit-learn
+
+Project Workflow
+
+1. Load and explore the dataset.
+2. Clean data and handle missing values.
+3. Select relevant features (GrLivArea, BedroomAbvGr, FullBath).
+4. Split the dataset into training (80%) and testing (20%) sets.
+5. Train the Multiple Linear Regression model.
+6. Generate house price predictions on unseen test data.
+7. Evaluate model performance using regression metrics.
+
+Model Evaluation
+
+• RMSE: [Paste your RMSE value here]
+• R² Score: [Paste your R² score here]
+
+Repository Contents
+
+• PRODIGY_ML_01.ipynb – Jupyter Notebook containing the complete code, analysis, and visualizations.
+• train.csv – Dataset used for training and testing the model.
+
