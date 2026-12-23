@@ -1,47 +1,52 @@
-PRODIGY_ML_01 – House Price Prediction
+# PRODIGY_ML_01 – House Price Prediction
 
-Machine Learning Internship – Task 1
+## Machine Learning Internship – Task 1
 
-This project is part of my Machine Learning Internship at Prodigy InfoTech.
+This project is part of my Machine Learning Internship at **Prodigy InfoTech**.
 
-Objective
-
+### Objective
 Build a Linear Regression model to predict house prices based on key property features:
-• Square Footage: GrLivArea
-• Number of Bedrooms: BedroomAbvGr
-• Number of Bathrooms: FullBath
+- **Square Footage:** `GrLivArea`
+- **Number of Bedrooms:** `BedroomAbvGr`
+- **Number of Bathrooms:** `FullBath`
 
-Dataset
+### Dataset
+- **File:** `train.csv`
+- **Source:** House Prices – Advanced Regression Techniques (Kaggle)
+- **Target Variable:** `SalePrice`
 
-• File: train.csv
-• Source: House Prices – Advanced Regression Techniques (Kaggle)
-• Target Variable: SalePrice
+### Technologies Used
+- Python
+- Jupyter Notebook
+- Pandas & NumPy
+- Matplotlib & Seaborn
+- Scikit-learn
 
-Technologies Used
-
-• Python
-• Jupyter Notebook
-• Pandas & NumPy
-• Matplotlib & Seaborn
-• Scikit-learn
-
-Project Workflow
-
+### Project Workflow
 1. Load and explore the dataset.
 2. Clean data and handle missing values.
-3. Select relevant features (GrLivArea, BedroomAbvGr, FullBath).
+3. Select relevant features (`GrLivArea`, `BedroomAbvGr`, `FullBath`).
 4. Split the dataset into training (80%) and testing (20%) sets.
 5. Train the Multiple Linear Regression model.
 6. Generate house price predictions on unseen test data.
 7. Evaluate model performance using regression metrics.
 
-Model Evaluation
+### Model Evaluation
+- **RMSE:** `[Paste your RMSE value here]`
+- **R² Score:** `[Paste your R² score here]`
 
-• RMSE: [Paste your RMSE value here]
-• R² Score: [Paste your R² score here]
+### Repository Contents
+- `PRODIGY_ML_01.ipynb` – Jupyter Notebook containing the complete code, analysis, and visualizations.
+- `train.csv` – Dataset used for training and testing the model.
 
-Repository Contents
+### How to Run
+1. Clone this repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Open `PRODIGY_ML_01.ipynb` in Jupyter Notebook or VS Code and run all cells.
 
-• PRODIGY_ML_01.ipynb – Jupyter Notebook containing the complete code, analysis, and visualizations.
-• train.csv – Dataset used for training and testing the model.
+### Learning Outcome
+Gained hands-on experience with Multiple Linear Regression, feature selection, data preprocessing, train-test splitting, and evaluating regression models in Python.
 
+**Internship Organization:** Prodigy InfoTech
