@@ -32,8 +32,9 @@ Build a Linear Regression model to predict house prices based on key property fe
 7. Evaluate model performance using regression metrics.
 
 ### Model Evaluation
-- **RMSE:** `[Paste your RMSE value here]`
-- **R² Score:** `[Paste your R² score here]`
+- **MAE:** `36018.563138363446`
+- **MSE:** `2810942965.2180653`
+- **R² Score:** `0.6335301929422245`
 
 ### Repository Contents
 - `PRODIGY_ML_01.ipynb` – Jupyter Notebook containing the complete code, analysis, and visualizations.
