@@ -9,7 +9,8 @@ Build a Linear Regression model to predict house prices based on key property fe
 - **Square Footage:** `GrLivArea`
 - **Number of Bedrooms:** `BedroomAbvGr`
 - **Number of Bathrooms:** `FullBath`
-
+- **Number of Bathrooms:** `HalfBath`
+- 
 ### Dataset
 - **File:** `train.csv`
 - **Source:** House Prices – Advanced Regression Techniques (Kaggle)
@@ -43,7 +44,7 @@ Build a Linear Regression model to predict house prices based on key property fe
 ### How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/deepikachauhan731-sketch/PRODIGY_ML_01
    ```
 2. Open `PRODIGY_ML_01.ipynb` in Jupyter Notebook or VS Code and run all cells.
 
